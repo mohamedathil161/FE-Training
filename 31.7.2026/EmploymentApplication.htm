@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employment Application</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 500px;
+        margin: 20px;
+      }
+
+      td {
+        border: 1px solid gray;
+        padding: 4px;
+      }
+
+      input[type="text"] {
+        width: 120px;
+      }
+
+      textarea {
+        width: 260px;
+        height: 70px;
+        resize: none;
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <table>
+        <tr>
+          <td colspan="2"><strong>Employment Application</strong></td>
+        </tr>
+
+        <tr>
+          <td>First Name</td>
+          <td>
+            <input type="text" placeholder="Enter First Name" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Last Name</td>
+          <td>
+            <input type="text" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Position</td>
+          <td>
+            <select>
+              <option>Accountant</option>
+              <option>Developer</option>
+              <option>Designer</option>
+              <option>Manager</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Experience Level</td>
+          <td>
+            <select>
+              <option>Entry level</option>
+              <option>Intermediate</option>
+              <option>Experienced</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Job Type</td>
+          <td>
+            <input type="checkbox" id="full" />
+            <label for="full">Full-Time</label>
+
+            <input type="checkbox" id="part" />
+            <label for="part">Part-Time</label>
+
+            <input type="checkbox" id="contract" />
+            <label for="contract">Contract</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Employment Status</td>
+          <td>
+            <input type="radio" name="status" id="employed" />
+            <label for="employed">Employed</label>
+
+            <input type="radio" name="status" id="unemployed" />
+            <label for="unemployed">Unemployed</label>
+
+            <input type="radio" name="status" id="student" />
+            <label for="student">Student</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Additional Comments</td>
+          <td>
+            <textarea></textarea>
+          </td>
+        </tr>
+
+        <tr>
+          <td></td>
+          <td>
+            <input type="submit" value="Submit" />
+            <input type="reset" value="Reset" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

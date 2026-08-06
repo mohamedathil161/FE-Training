@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .timeline {
+        position: relative;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px 0;
+        font-family: sans-serif;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 20px;
+        width: 4px;
+        height: 100%;
+        background-color: #cbd5e1;
+        border-radius: 2px;
+      }
+
+      .timeline-item {
+        position: relative;
+        margin-bottom: 30px;
+        padding-left: 50px;
+      }
+
+      .timeline-dot {
+        position: absolute;
+        left: 14px;
+        top: 4px;
+        /* width: 16px;
+        height: 16px; */
+        /* border-radius: 50%;*/
+        /* background-color: #3b82f6;*/
+        width: 0px;
+        border: 3px solid #fff;
+        box-shadow: 0 0 0 2px #3b82f6;
+        /* z-index: 1; */
+      }
+
+      .timeline-date {
+        font-weight: bold;
+        color: #64748b;
+        font-size: 0.875rem;
+        margin-bottom: 4px;
+      }
+
+      .timeline-content {
+        background-color: #f8fafc;
+        padding: 15px;
+        border-radius: 8px;
+        border: 1px solid #e2e8f0;
+      }
+
+      .timeline-content h3 {
+        margin: 0 0 8px 0;
+        color: #1e293b;
+      }
+
+      .timeline-content p {
+        margin: 0;
+        color: #475569;
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2026</div>
+        <div class="timeline-content">
+          <h3>Project Launched</h3>
+          <p>
+            The platform went live to the public with fully optimized features.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2025</div>
+        <div class="timeline-content">
+          <h3>Beta Testing</h3>
+          <p>
+            Over 5,000 users participated in our closed beta performance tests.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
